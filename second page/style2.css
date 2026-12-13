@@ -1,0 +1,109 @@
+body{
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin: 0;
+}
+h1, h2, h3, h4, h5, h6, p, ul, a{
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+button{
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+}
+.shooter_back img{
+    width:82px ;
+    height:83px ;
+    background-color:#101D3A ;
+}
+.shooter_back{
+    background-color:#101D3A;
+    border: 0;
+}
+header{
+    background-color: #101D3A;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 22px 41px;
+}
+header nav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: #fff;
+    font-size: 48px ;
+    font-family: 700;
+    gap: 40px;
+}
+header h2{
+    display: flex;
+    align-items: center;
+    color: #fff ;
+    font-size: 48px ;
+    font-family: 900;
+}
+header nav a{
+    color:#fff;
+    text-decoration: none;
+}
+.card {
+  background: #fff;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 60px;
+}
+
+.left h1 { margin-bottom: 24px; }
+.left p { font-size: 24px; margin-bottom: 18px; }
+
+.right { text-align: center; }
+.total-label { font-size: 24px; margin-bottom: 24px; }
+
+/* Кольцо прогресса */
+.donut {
+  --p: 0;                 /* процент закраски, меняется из JS */
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  /* светло-голубой — фон, насыщенный — закрашенная часть */
+  background: conic-gradient(#438BCB calc(var(--p) * 1%), #A9D8F5 0);
+}
+
+.donut-hole {
+  position: absolute;
+  width: 140px; height: 140px;
+  margin: 40px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.donut {
+    position: relative;
+}
+
+.home-btn {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: 60%;
+  padding: 18px;
+  border: none;
+  border-radius: 24px;
+  background: #e88a8a;
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
