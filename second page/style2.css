@@ -55,39 +55,34 @@ header nav a{
     text-decoration: none;
 }
 .card {
-  background: #fff;
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 60px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 60px;
+    margin: 30px 133px auto 40px;
 }
-
-.left h1 { margin-bottom: 24px; }
-.left p { font-size: 24px; margin-bottom: 18px; }
-
-.right { text-align: center; }
-.total-label { font-size: 24px; margin-bottom: 24px; }
 
 /* Кольцо прогресса */
 .donut {
-  --p: 0;                 /* процент закраски, меняется из JS */
-  width: 220px;
-  height: 220px;
-  border-radius: 50%;
-  /* светло-голубой — фон, насыщенный — закрашенная часть */
-  background: conic-gradient(#438BCB calc(var(--p) * 1%), #A9D8F5 0);
+    --p: 0;                 /* процент закраски, меняется из JS */
+    width: 412px;
+    height: 412px;
+    border-radius: 50%;
+    /* светло-голубой — фон, насыщенный — закрашенная часть */
+    background: conic-gradient(#438BCB calc(var(--p) * 1%), #A9D8F5 0);
 }
 
 .donut-hole {
-  position: absolute;
-  width: 140px; height: 140px;
-  margin: 40px;
-  border-radius: 50%;
-  background: #fff;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 48px;
-  font-weight: bold;
+    position: absolute;
+    width: 278px;
+    height: 278px;
+    margin: 66.5px;
+    border-radius: 50%;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    font-weight: bold;
 }
 
 .donut {
@@ -95,15 +90,43 @@ header nav a{
 }
 
 .home-btn {
-  grid-column: 1 / -1;
-  justify-self: center;
-  width: 60%;
-  padding: 18px;
-  border: none;
-  border-radius: 24px;
-  background: #e88a8a;
-  color: #fff;
-  font-size: 22px;
-  font-weight: bold;
-  cursor: pointer;
+    grid-column: 1 / -1;
+    justify-self: center;
+    border: none;
+    border-radius: 16px;
+    background: #F07878;
+    color: #fff;
+    font-size: 40px;
+    font-weight: 700;
+    width: 90%;
+    cursor: pointer;
+    padding:28px;
+}
+.left h1{
+    font-size: 46px;
+    font-family: 700;
+}
+.left p{
+    font-size: 40px;
+    font-family: 500;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    gap:50px;
+}
+.total-label{
+    font-size: 40px;
+    font-family: 500;
+    margin-bottom: 49px;
+    margin-top: 33px;
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#donut-num{
+    font-size: 78px;
+    font-family: 900;
 }
