@@ -130,3 +130,10 @@ header nav a{
     font-size: 78px;
     font-family: 900;
 }
+.home-btn:hover{
+    background-color: #1D3157;
+}
+.home-btn:active{
+    background-color: #A9D8F5;
+    color: #000;
+}
