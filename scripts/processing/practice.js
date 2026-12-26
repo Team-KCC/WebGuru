@@ -1,4 +1,4 @@
-function code_write() {
+function code_write(id) {
     let cur_code = document.querySelector("textarea");
-    write([cur_code.value, 'p']);
+    write([cur_code.value, id]);
 }

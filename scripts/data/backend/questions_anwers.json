@@ -1,0 +1,214 @@
+[
+  {
+    "id": 0,
+    "type": "variants",
+    "answer": [1, 0, 0, 0]
+  },
+  {
+    "id": 1,
+    "type": "variants",
+    "answer": [1, 0, 0, 0]
+  },
+  {
+    "id": 2,
+    "type": "variants",
+    "answer": [1, 0, 0, 0]
+  },
+  {
+    "id": 3,
+    "type": "variants",
+    "answer": [1, 0, 0, 0]
+  },
+  {
+    "id": 4,
+    "type": "variants",
+    "answer": [1, 0, 0, 0]
+  },
+  {
+    "id": 5,
+    "type": "variants",
+    "answer": [1, 0, 0, 0]
+  },
+  {
+    "id": 6,
+    "type": "variants",
+    "answer": [1, 0, 0, 0]
+  },
+  {
+    "id": 7,
+    "type": "variants",
+    "answer": [1, 0, 0, 0]
+  },
+  {
+    "id": 8,
+    "type": "variants",
+    "answer": [1, 0, 0, 0]
+  },
+  {
+    "id": 9,
+    "type": "variants",
+    "answer": [1, 0, 0, 0]
+  },
+  {
+    "id": 10,
+    "type": "variants",
+    "answer": [1, 0, 0, 0]
+  },
+  {
+    "id": 11,
+    "type": "variants",
+    "answer": [1, 0, 0, 0]
+  },
+  {
+    "id": 12,
+    "type": "variants",
+    "answer": [1, 0, 0, 0]
+  },
+  {
+    "id": 13,
+    "type": "input",
+    "answers": [
+      "быстрая сортировка",
+      "quicksort",
+      "quick sort",
+      "сортировка слиянием",
+      "mergesort",
+      "merge sort",
+      "пирамидальная сортировка",
+      "сортировка кучей",
+      "heapsort",
+      "heap sort"
+    ]
+  },
+  {
+    "id": 14,
+    "type": "input",
+    "answers": [
+      "рефлексия",
+      "reflection",
+      "интроспекция",
+      "introspection",
+      "rtti"
+    ]
+  },
+  {
+    "id": 15,
+    "type": "input",
+    "answers": [
+      "dns",
+      "днс",
+      "domain name system",
+      "система доменных имен",
+      "система доменных имён"
+    ]
+  },
+  {
+    "id": 16,
+    "type": "input",
+    "answers": [
+      "get",
+      "put",
+      "delete",
+      "head",
+      "options",
+      "trace"
+    ]
+  },
+  {
+    "id": 17,
+    "type": "input",
+    "answers": [
+      "база данных",
+      "бд",
+      "субд",
+      "database",
+      "db",
+      "dbms"
+    ]
+  },
+  {
+    "id": 18,
+    "type": "input",
+    "answers": [
+      "docker",
+      "докер"
+    ]
+  },
+  {
+    "id": 19,
+    "type": "input",
+    "answers": [
+      "dockerfile",
+      "докерфайл"
+    ]
+  },
+  {
+    "id": 20,
+    "type": "input",
+    "answers": [
+      "api",
+      "апи",
+      "application programming interface",
+      "программный интерфейс приложения"
+    ]
+  },
+  {
+    "id": 21,
+    "type": "input",
+    "answers": [
+      "идемпотентность",
+      "idempotency",
+      "idempotence"
+    ]
+  },
+  {
+    "id": 22,
+    "type": "input",
+    "answers": [
+      "404",
+      "404 not found",
+      "not found"
+    ]
+  },
+  {
+    "id": 23,
+    "type": "input",
+    "answers": [
+      "409",
+      "409 conflict",
+      "conflict"
+    ]
+  },
+  {
+    "id": 24,
+    "type": "input",
+    "answers": [
+      "500",
+      "500 internal server error",
+      "internal server error"
+    ]
+  },
+  {
+    "id": 25,
+    "type": "variants",
+    "answer": [1, 0, 0, 0]
+  },
+  {
+    "id": 26,
+    "type": "variants",
+    "answer": [1, 0, 0, 0]
+  },
+  {
+    "id": 27,
+    "type": "input",
+    "answers": [
+      "кэш",
+      "кеш",
+      "cache",
+      "in-memory cache",
+      "redis",
+      "редис",
+      "memcached"
+    ]
+  }
+]

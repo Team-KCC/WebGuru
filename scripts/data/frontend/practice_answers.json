@@ -1,0 +1,10 @@
+[
+  {
+    "id": 0,
+    "answer": "document.getElementById('output').textContent = 'Привет';"
+  },
+  {
+    "id": 1,
+    "answer": "document.getElementById('box').style.backgroundColor = 'red';"
+  }
+]

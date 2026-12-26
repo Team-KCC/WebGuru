@@ -1,9 +1,9 @@
-function confirm_answer(type) {
+function confirm_answer(type, id) {
     if (type === "variants") {
-        select_variant(-1, "write");
+        select_variant(-1, "write", id);
     } else if (type === "input") {
-        input_write();
+        input_write(id);
     } else if (type === "practice") {
-        code_write();
+        code_write(id);
     }
 }

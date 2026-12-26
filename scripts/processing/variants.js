@@ -1,8 +1,8 @@
 let cur_ans = [0, 0, 0, 0];
-function select_variant(num, mode = "base") {
+function select_variant(num, mode = "base", id = -1) {
     if (mode === "write") {
         if (cur_ans !== undefined) {
-            write([cur_ans, 'v']);
+            write([cur_ans, id]);
         }
         cur_ans = [0, 0, 0, 0];
         return;
