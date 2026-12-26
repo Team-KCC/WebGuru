@@ -2,91 +2,91 @@
   {
     "id": 0,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Что такое стек и что такое куча?",
     "weight": 10
   },
   {
     "id": 1,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Что такое функции высокого порядка?",
     "weight": 10
   },
   {
     "id": 2,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Что делает код читаемым?",
     "weight": 10
   },
   {
     "id": 3,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Что такое микросервисы?",
     "weight": 10
   },
   {
     "id": 4,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Что такое асинхронность?",
     "weight": 10
   },
   {
     "id": 5,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "TCP это?",
     "weight": 10
   },
   {
     "id": 6,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "UDP это?",
     "weight": 10
   },
   {
     "id": 7,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Авторизация это?",
     "weight": 10
   },
   {
     "id": 8,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Аутентификация это?",
     "weight": 10
   },
   {
     "id": 9,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Монолит это?",
     "weight": 10
   },
   {
     "id": 10,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Unit-тест это?",
     "weight": 10
   },
   {
     "id": 11,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Хеш-таблица, какие свойства?",
     "weight": 10
   },
   {
     "id": 12,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Зачем нужна обратная совместимость?",
     "weight": 10
   },
@@ -177,14 +177,14 @@
   {
     "id": 25,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Что такое ACID в базах данных?",
     "weight": 10
   },
   {
     "id": 26,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Что такое SQL-инъекция и как от нее защищаются?",
     "weight": 10
   },

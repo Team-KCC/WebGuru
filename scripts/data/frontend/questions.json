@@ -2,98 +2,98 @@
   {
     "id": 0,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "В чем разница между Reflow (Layout) и Repaint при отрисовке страницы браузером?",
     "weight": 10
   },
   {
     "id": 1,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Что такое Critical Rendering Path (критический путь рендеринга) в браузере?",
     "weight": 10
   },
   {
     "id": 2,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Чем CSS Grid принципиально отличается от Flexbox?",
     "weight": 10
   },
   {
     "id": 3,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "В чем разница между единицами измерения em, rem, vw и vh в CSS?",
     "weight": 10
   },
   {
     "id": 4,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Что такое контекст наложения (Stacking Context) и как он влияет на работу z-index?",
     "weight": 10
   },
   {
     "id": 5,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Чем атрибуты async и defer отличаются при подключении скриптов на страницу?",
     "weight": 10
   },
   {
     "id": 6,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "В чем разница между localStorage, sessionStorage и Cookie в браузере?",
     "weight": 10
   },
   {
     "id": 7,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Что такое всплытие и погружение событий (Event Bubbling и Capturing) в DOM?",
     "weight": 10
   },
   {
     "id": 8,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Зачем на собеседованиях спрашивают про делегирование событий (Event Delegation) в DOM?",
     "weight": 10
   },
   {
     "id": 9,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Что такое CORS и почему браузер блокирует некоторые запросы к чужим доменам?",
     "weight": 10
   },
   {
     "id": 10,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Чем растровые форматы изображений (PNG, JPEG, WebP) отличаются от векторного SVG?",
     "weight": 10
   },
   {
     "id": 11,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Что такое Shadow DOM и для чего он используется при создании компонентов?",
     "weight": 10
   },
   {
     "id": 12,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "В чем разница между адаптивной (Adaptive) и отзывчивой (Responsive) версткой?",
     "weight": 10
   },
   {
     "id": 13,
     "topic": "",
-    "type": "variant",
+    "type": "variants",
     "content": "Что такое доступность (a11y) в веб-разработке и зачем нужны ARIA-атрибуты?",
     "weight": 10
   },
