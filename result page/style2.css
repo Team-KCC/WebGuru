@@ -1,0 +1,139 @@
+body{
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin: 0;
+}
+h1, h2, h3, h4, h5, h6, p, ul, a{
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+button{
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+}
+.shooter_back img{
+    width:82px ;
+    height:83px ;
+    background-color:#101D3A ;
+}
+.shooter_back{
+    background-color:#101D3A;
+    border: 0;
+}
+header{
+    background-color: #101D3A;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 22px 41px;
+}
+header nav{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: #fff;
+    font-size: 48px ;
+    font-family: 700;
+    gap: 40px;
+}
+header h2{
+    display: flex;
+    align-items: center;
+    color: #fff ;
+    font-size: 48px ;
+    font-family: 900;
+}
+header nav a{
+    color:#fff;
+    text-decoration: none;
+}
+.card {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 60px;
+    margin: 30px 133px auto 40px;
+}
+
+/* Кольцо прогресса */
+.donut {
+    --p: 0;                 /* процент закраски, меняется из JS */
+    width: 412px;
+    height: 412px;
+    border-radius: 50%;
+    /* светло-голубой — фон, насыщенный — закрашенная часть */
+    background: conic-gradient(#438BCB calc(var(--p) * 1%), #A9D8F5 0);
+}
+
+.donut-hole {
+    position: absolute;
+    width: 278px;
+    height: 278px;
+    margin: 66.5px;
+    border-radius: 50%;
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.donut {
+    position: relative;
+}
+
+.home-btn {
+    grid-column: 1 / -1;
+    justify-self: center;
+    border: none;
+    border-radius: 16px;
+    background: #F07878;
+    color: #fff;
+    font-size: 40px;
+    font-weight: 700;
+    width: 90%;
+    cursor: pointer;
+    padding:28px;
+}
+.left h1{
+    font-size: 46px;
+    font-family: 700;
+}
+.left p{
+    font-size: 40px;
+    font-family: 500;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    gap:50px;
+}
+.total-label{
+    font-size: 40px;
+    font-family: 500;
+    margin-bottom: 49px;
+    margin-top: 33px;
+}
+.right{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#donut-num{
+    font-size: 78px;
+    font-family: 900;
+}
+.home-btn:hover{
+    background-color: #1D3157;
+}
+.home-btn:active{
+    background-color: #A9D8F5;
+    color: #000;
+}

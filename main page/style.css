@@ -1,0 +1,197 @@
+body{
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin: 0;
+}
+h1, h2, h3, h4, h5, h6, p, ul, a{
+    margin: 0;
+    padding: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+button{
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+}
+.top_menu_sec{
+    background-color: #101D3A;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding: 22px 28px 22px 41px;
+}
+.top_menu_sec h1{
+    font-size: 80px ;
+    font-family: 900;
+    color: #fff;
+}
+.top_menu_sec img{
+    position: absolute;
+    width: 132px;
+    height: 97px ;
+    left: 41px;
+    top: 22px;
+}
+.base{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+}
+.side_menu_sec{
+    background-color: #1D3157;
+    padding: 40px 20px 0px 20px;
+    height: 100%;
+}
+.side_menu_sec a{
+    color:#fff;
+    text-decoration: none;
+    font-size: 24px ;
+    font-family: 500;
+    display: flex;
+    justify-content: center;
+    white-space: normal;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+.side_nav{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:30px;
+    justify-content: center;
+}
+.welcome_sec{
+    padding:  20px 24px;
+    position: relative;
+}
+.welcome_sec img{
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+.over_img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    box-sizing: border-box;
+}
+.welcome_text h1{
+    font-size: 48px ;
+    font-family: 800;
+    color:#fff;
+}
+.welcome_text p{
+    font-size: 24px ;
+    font-family: 500;
+    color:#fff;
+}
+.welcome_text{
+    width: 57%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.comp_img img{
+    width: 378px;
+    height: 252px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24.5px;
+}
+.card{
+    background-color: #438BCB;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: row;
+    gap:11px;
+    padding: 10px 20px;
+}
+.card_right h2{
+    color:#fff;
+    font-size: 30px;
+    font-family: 500 ;
+}
+.card_right p{
+    color:#fff;
+    font-size: 20px ;
+    font-family: 400;
+}
+.card_right{
+    display: flex;
+    flex-direction: column;
+    gap:4px;
+}
+.card_btn{
+    width:242px ;
+    height: 52px;
+    background-color: #F07878;
+    border-radius: 16px;
+    border: none;
+    font-size: 20px ;
+    font-family: 700;
+    color:#fff;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    transition: all 0.3s ease;
+}
+.course_cards{
+    padding: 11px 24px 31px 24px;
+}
+.side_nav a:hover{
+    color:#A9D8F5;
+    text-decoration: underline;
+}
+.side_nav a:active{
+    color:#438BCB;
+    text-decoration: underline;
+}
+.card_btn:hover{
+    background-color: #1D3157;
+}
+.card_btn:active{
+    background-color: #A9D8F5;
+}
+.progress_text{
+    display: block;
+    font-size:20px ;
+    font-family:900 ;
+    color: #fff;
+}
+.progress_bar{
+    background-color: #1D3157;
+    height: 10px;
+    border-radius: 16px;
+    flex-grow:1;
+    overflow:hidden;
+    border: none;
+}
+.progress_fill{
+    background-color: #A9D8F5;
+    height: 90%;
+    border-radius: 16px;
+    width: 0%;
+    transition: width 0.5s ease-in-out;
+}
+.progress{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 5px;
+}
