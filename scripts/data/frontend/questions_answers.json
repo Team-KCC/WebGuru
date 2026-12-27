@@ -2,27 +2,27 @@
   {
     "id": 0,
     "type": "variants",
-    "answer": [1, 0, 0, 0]
+    "answer": [0, 0, 1, 0]
   },
   {
     "id": 1,
     "type": "variants",
-    "answer": [1, 0, 0, 0]
+    "answer": [0, 1, 0, 0]
   },
   {
     "id": 2,
     "type": "variants",
-    "answer": [1, 0, 0, 0]
+    "answer": [0, 0, 0, 1]
   },
   {
     "id": 3,
     "type": "variants",
-    "answer": [1, 0, 0, 0]
+    "answer": [0, 1, 0, 0]
   },
   {
     "id": 4,
     "type": "variants",
-    "answer": [1, 0, 0, 0]
+    "answer": [0, 0, 0, 1]
   },
   {
     "id": 5,
@@ -32,32 +32,32 @@
   {
     "id": 6,
     "type": "variants",
-    "answer": [1, 0, 0, 0]
+    "answer": [0, 0, 1, 0]
   },
   {
     "id": 7,
     "type": "variants",
-    "answer": [1, 0, 0, 0]
+    "answer": [0, 1, 0, 0]
   },
   {
     "id": 8,
     "type": "variants",
-    "answer": [1, 0, 0, 0]
+    "answer": [0, 0, 0, 1]
   },
   {
     "id": 9,
     "type": "variants",
-    "answer": [1, 0, 0, 0]
+    "answer": [0, 0, 1, 0]
   },
   {
     "id": 10,
     "type": "variants",
-    "answer": [1, 0, 0, 0]
+    "answer": [0, 1, 0, 0]
   },
   {
     "id": 11,
     "type": "variants",
-    "answer": [1, 0, 0, 0]
+    "answer": [0, 0, 0, 1]
   },
   {
     "id": 12,
@@ -67,7 +67,7 @@
   {
     "id": 13,
     "type": "variants",
-    "answer": [1, 0, 0, 0]
+    "answer": [0, 0, 1, 0]
   },
   {
     "id": 14,

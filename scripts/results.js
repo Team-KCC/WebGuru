@@ -37,6 +37,7 @@ async function get_results() {
         if (right_obj) {
             if (typeof cur_answer === "string") {
                 cur_answer = cur_answer.trim().toLowerCase();
+                cur_answer = cur_answer.replaceAll('\n', '');
                 if (right_obj.answers) {
                     for (let j = 0; j < right_obj.answers.length; j++) {
                         if (cur_answer === right_obj.answers[j].toLowerCase()) {
@@ -64,7 +65,9 @@ async function get_results() {
         let cur_id = user_answers[i + num_questions][1];
         let cur_answer = user_answers[i + num_questions][0];
         cur_answer = delete_all_spaces(cur_answer);
-        if (cur_answer === correctly_practice_answers[cur_id]) {
+        console.log(cur_answer);
+        if (cur_answer === correctly_practice_answers[cur_id].answer) {
+            console.log("да")
             num_correctly_practice++;
         }
     }
