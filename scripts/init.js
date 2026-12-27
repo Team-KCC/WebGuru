@@ -53,7 +53,8 @@ async function init(category) {
     localStorage.setItem("variants", variants_json);
     localStorage.setItem("questions_answers", questions_answers_json);
     localStorage.setItem("practice_answers", practice_answers_json);
-    window.location.href = "../trainer/index6.html";
+
+    window.location.href = "../result%20page/index2.html";
 }
 
 function update_progress_bars() {

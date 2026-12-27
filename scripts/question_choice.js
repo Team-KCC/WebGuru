@@ -30,6 +30,12 @@ async function start_quiz() {
         course = "web";
     }
 
+    let saved_start_type = localStorage.getItem("start_type");
+    if (saved_start_type) {
+        active_type = saved_start_type;
+        localStorage.removeItem("start_type");
+    }
+
     num_questions = localStorage.getItem("num_questions");
     num_practice = localStorage.getItem("num_practice");
     let raw_variants = localStorage.getItem("variants");
@@ -38,10 +44,6 @@ async function start_quiz() {
 
     let solved_questions = localStorage.getItem("solved_questions_" + course);
     let solved_practice = localStorage.getItem("solved_practice_" + course);
-
-    localStorage.removeItem("variants");
-    localStorage.removeItem("questions");
-    localStorage.removeItem("practice");
 
     num_questions = parseInt(num_questions, 10);
     num_practice = parseInt(num_practice, 10);

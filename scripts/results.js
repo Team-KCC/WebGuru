@@ -158,4 +158,30 @@ async function get_results() {
     donut.style.background = `conic-gradient(#A8D6F0 0% ${100 - total_percent}%, #4188C8 ${100 - total_percent}% 100%)`;
 }
 
+document.body.addEventListener("click", function(event) {
+    let link_test = event.target.closest("#test");
+    if (link_test) {
+        event.preventDefault();
+        localStorage.setItem("start_type", "variants");
+        window.location.href = "../trainer/index6.html";
+        return;
+    }
+
+    let link_free = event.target.closest("#free_answer");
+    if (link_free) {
+        event.preventDefault();
+        localStorage.setItem("start_type", "input");
+        window.location.href = "../trainer/index6.html";
+        return;
+    }
+
+    let link_practis = event.target.closest("#practis");
+    if (link_practis) {
+        event.preventDefault();
+        localStorage.setItem("start_type", "practice");
+        window.location.href = "../trainer/index6.html";
+        return;
+    }
+});
+
 void get_results();
