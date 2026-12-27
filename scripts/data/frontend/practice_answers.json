@@ -1,10 +1,11 @@
 [
   {
     "id": 0,
-    "answer": "document.getElementById('output').textContent = 'Привет';"
+    "answer": "document.querySelector('output').textContent = 'Привет';"
   },
   {
     "id": 1,
-    "answer": "document.getElementById('box').style.backgroundColor = 'red';"
+    "answer": "document.querySelector('box').style.backgroundColor='red';"
   }
 ]
+

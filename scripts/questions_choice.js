@@ -1,5 +1,4 @@
 async function start_quiz() {
-    console.log("Я ЗАПУСТИЛСЯ")
     let num_questions = localStorage.getItem("num_questions");
     let num_practice = localStorage.getItem("num_practice");
     let variants = localStorage.getItem("variants");
@@ -64,14 +63,14 @@ async function start_quiz() {
         let cur_page;
         let cur_question_css = document.querySelector("#question_css");
         if (cur_type === "variants") {
-            cur_page = await fetch("test_page/index4.html");
-            cur_question_css.href = "test_page/style4.css"
+            cur_page = await fetch("test%20page/index4.html");
+            cur_question_css.href = "test%20page/style4.css"
         } else if (cur_type === "input") {
-            cur_page = await fetch("free_response_page/index3.html");
-            cur_question_css.href = "free_response_page/style3.css"
+            cur_page = await fetch("free%20response%20page/index3.html");
+            cur_question_css.href = "free%20response%20page/style3.css"
         } else if (cur_type === "practice") {
-            cur_page = await fetch("practice_page/index5.html");
-            cur_question_css.href = "practice_page/style5.css"
+            cur_page = await fetch("practice%20page/index5.html");
+            cur_question_css.href = "practice%20page/style5.css"
         }
 
         let cur_page_html = await cur_page.text();
@@ -106,8 +105,7 @@ async function start_quiz() {
     } while (await can_next() && i_q < num_questions + num_practice);
 
     write("end");
-    console.log("Я выполнился");
-    window.location.href = "../result_page/index2.html";
+    window.location.href = "../result%20page/index2.html";
 }
 
 void start_quiz();

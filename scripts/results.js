@@ -10,14 +10,20 @@ async function get_results() {
     correctly_questions_answers = JSON.parse(correctly_questions_answers);
     correctly_practice_answers = JSON.parse(correctly_practice_answers);
 
-    function delete_all_spaces(string) {
+    function normalize_code(string) {
         let result = "";
         for (let i = 0; i < string.length; i++) {
-            if (string[i] !== ' ') {
-                result += string[i];
+            let ch = string[i];
+            if (ch === ' ' || ch === '\n' || ch === '\r' || ch === '\t') {
+                continue;
+            }
+            if (ch === '"') {
+                result += "'";
+            } else {
+                result += ch;
             }
         }
-        return result;
+        return result.toLowerCase();
     }
 
     let num_correctly_questions = 0;
@@ -27,17 +33,16 @@ async function get_results() {
         let cur_id = user_answers[i][1];
         let cur_answer = user_answers[i][0];
         let right_obj = null;
-        for (let k = 0; k < correctly_questions_answers.length; k++) {
-            if (correctly_questions_answers[k].id === cur_id) {
-                right_obj = correctly_questions_answers[k];
+        for (let j = 0; j < correctly_questions_answers.length; j++) {
+            if (correctly_questions_answers[j].id === cur_id) {
+                right_obj = correctly_questions_answers[j];
                 break;
             }
         }
 
         if (right_obj) {
             if (typeof cur_answer === "string") {
-                cur_answer = cur_answer.trim().toLowerCase();
-                cur_answer = cur_answer.replaceAll('\n', '');
+                cur_answer = cur_answer.trim().toLowerCase().replaceAll('\n', '');
                 if (right_obj.answers) {
                     for (let j = 0; j < right_obj.answers.length; j++) {
                         if (cur_answer === right_obj.answers[j].toLowerCase()) {
@@ -64,11 +69,20 @@ async function get_results() {
     for (let i = 0; i < num_practice; i++) {
         let cur_id = user_answers[i + num_questions][1];
         let cur_answer = user_answers[i + num_questions][0];
-        cur_answer = delete_all_spaces(cur_answer);
-        console.log(cur_answer);
-        if (cur_answer === correctly_practice_answers[cur_id].answer) {
-            console.log("да")
-            num_correctly_practice++;
+        let right_practice_obj = null;
+        for (let j = 0; j < correctly_practice_answers.length; j++) {
+            if (correctly_practice_answers[j].id === cur_id) {
+                right_practice_obj = correctly_practice_answers[j];
+                break;
+            }
+        }
+
+        if (right_practice_obj) {
+            let clean_user = normalize_code(cur_answer);
+            let clean_right = normalize_code(right_practice_obj.answer);
+            if (clean_user === clean_right) {
+                num_correctly_practice++;
+            }
         }
     }
 

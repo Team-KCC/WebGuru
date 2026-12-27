@@ -28,7 +28,7 @@ async function init(category) {
         questions_answers_json = await (await fetch("../../scripts/data/backend/questions_answers.json")).text();
         practice_answers_json = await (await fetch("../../scripts/data/backend/practice_answers.json")).text();
     }
-    console.log(num_questions);
+
     localStorage.setItem("num_questions", String(num_questions));
     localStorage.setItem("num_practice", String(num_practice));
     localStorage.setItem("questions", questions_json);
@@ -36,6 +36,5 @@ async function init(category) {
     localStorage.setItem("variants", variants_json);
     localStorage.setItem("questions_answers", questions_answers_json);
     localStorage.setItem("practice_answers", practice_answers_json);
-
     window.location.href = "../trainer/index6.html";
 }
