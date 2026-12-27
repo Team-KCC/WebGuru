@@ -11,9 +11,9 @@
 </head>
 <body>
     <header>
-        <button type="button" class="shooter_back">
-            <img src="image 1.png" alt="">
-        </button>
+        <a href="C:\Users\Юля\Downloads\WebGuru\WebGuru\main page\index.html" class="shooter_back">
+            <img src="image%201.png" alt="">
+        </a>
         <nav>
             <ul><a href="#" id="test">Тест</a></ul>
             <ul><a href="#" id="free_answer">Свободный ответ</a></ul>
@@ -23,24 +23,24 @@
     </header>
     <main>
         <div class="left">
-            <h1 class="topic"></h1>
-            <h2 class="qestion"></h2>
+            <h1 id="topic"></h1>
+            <h2 id="question"></h2>
             <div class="answers">
                 <div class="answer">
-                    <button class="yesno" data-index="0"></button>
-                    <p class="question_text"></p>
+                    <button class="yesno" data-index="0" onclick="select_variant(0)"></button>
+                    <p class="question_text0"></p>
                 </div>
                 <div class="answer">
-                    <button class="yesno" data-index="1"></button>
-                    <p class="question_text"></p>
+                    <button class="yesno" data-index="1" onclick="select_variant(1)"></button>
+                    <p class="question_text1"></p>
                 </div>
                 <div class="answer">
-                    <button class="yesno" data-index="2"></button>
-                    <p class="question_text"></p>
+                    <button class="yesno" data-index="2" onclick="select_variant(2)"></button>
+                    <p class="question_text2"></p>
                 </div>
                 <div class="answer">
-                    <button class="yesno" data-index="3"></button>
-                    <p class="question_text"></p>
+                    <button class="yesno" data-index="3" onclick="select_variant(3)"></button>
+                    <p class="question_text3"></p>
                 </div>
             </div>
             <button type="button" class="btn_main">Следующий вопрос</button>

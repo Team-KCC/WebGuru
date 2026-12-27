@@ -90,7 +90,7 @@ main{
     border: 1px solid #d9d9d9;
     background-color: rgba(244, 246, 249, 0.11);
 }
-.main_btn{
+.btn_main{
     background-color: #F07878;
     color: #fff;
     font-size: 20px;
@@ -109,10 +109,10 @@ main{
     margin-top: 90px;
     display: none;
 }
-.main_btn:hover{
+.btn_main:hover{
     background-color: #1D3157;
 }
-.main_btn:active{
+.btn_main:active{
     background-color: #A9D8F5;
     color: #000;
 }

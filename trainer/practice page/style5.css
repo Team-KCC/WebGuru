@@ -108,7 +108,7 @@ nav a:active{
     font-family: 400;
     color: #000;
 }
-.main__btn{
+.btn_main{
     width: 242px;
     height: 52px;
     border-radius: 16px;
@@ -119,10 +119,10 @@ nav a:active{
     border: none;
     margin-top: 143px;
 }
-.main__btn:hover{
+.btn_main:hover{
     background-color: #1D3157;
 }
-.main__btn:active{
+.btn_main:active{
     background-color: #A9D8F5;
     color: #000;
 }
