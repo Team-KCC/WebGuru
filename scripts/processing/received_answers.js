@@ -1,5 +1,5 @@
 let saved_raw = localStorage.getItem("received_answers");
-let received_answers = Array();
+let received_answers = [];
 if (saved_raw) {
     received_answers = JSON.parse(saved_raw);
 }

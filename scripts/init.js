@@ -3,7 +3,6 @@ async function init(category) {
     let questions_json, practice_json;
     let variants_json;
     let questions_answers_json, practice_answers_json;
-
     if (category === "web") {
         num_questions = 15;
         num_practice = 0;
@@ -29,7 +28,6 @@ async function init(category) {
         questions_answers_json = await (await fetch("../../scripts/data/backend/questions_answers.json")).text();
         practice_answers_json = await (await fetch("../../scripts/data/backend/practice_answers.json")).text();
     }
-
     let parsed_q = JSON.parse(questions_json);
     let parsed_p = JSON.parse(practice_json);
     let count_q = 0;
@@ -40,7 +38,6 @@ async function init(category) {
     if (parsed_p) {
         count_p = parsed_p.length;
     }
-
     localStorage.setItem("current_course", category);
     localStorage.setItem("total_" + category, String(count_q + count_p));
     localStorage.setItem("total_q_" + category, String(count_q));
@@ -60,7 +57,6 @@ async function init(category) {
 function update_progress_bars() {
     let courses = Array("web", "frontend", "backend");
     let cards = document.querySelectorAll(".card");
-
     for (let i = 0; i < courses.length; i++) {
         if (!cards[i]) {
             continue;
@@ -69,7 +65,6 @@ function update_progress_bars() {
         let total = parseInt(localStorage.getItem("total_" + course), 10);
         let solved_q = JSON.parse(localStorage.getItem("solved_questions_" + course));
         let solved_p = JSON.parse(localStorage.getItem("solved_practice_" + course));
-
         let solved_count = 0;
         if (solved_q) {
             solved_count += solved_q.length;
@@ -77,7 +72,6 @@ function update_progress_bars() {
         if (solved_p) {
             solved_count += solved_p.length;
         }
-
         let percent = 0;
         if (total > 0) {
             percent = Math.round((solved_count / total) * 100);
@@ -85,10 +79,8 @@ function update_progress_bars() {
         if (percent > 100) {
             percent = 100;
         }
-
         let text_el = cards[i].querySelector(".progress_text");
         let fill_el = cards[i].querySelector(".progress_fill");
-
         if (text_el) {
             text_el.textContent = String(percent) + "%";
         }

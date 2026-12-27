@@ -1,7 +1,6 @@
 let ptr_questions = 0;
 let ptr_free_response = 0;
 let ptr_practice = 0;
-
 let active_type = "variants";
 let next_step_resolve = null;
 
@@ -44,12 +43,10 @@ async function render_question_page(cur_question, cur_type, cur_id, variants, is
         cur_page = await fetch("practice%20page/index5.html");
         cur_question_css.href = "practice%20page/style5.css";
     }
-
     let cur_page_html = await cur_page.text();
     let parser = new DOMParser();
     let doc = parser.parseFromString(cur_page_html, "text/html");
     document.body.innerHTML = doc.body.innerHTML;
-
     let real_id = cur_question.id;
     if (real_id === undefined) {
         real_id = cur_id;
@@ -60,14 +57,12 @@ async function render_question_page(cur_question, cur_type, cur_id, variants, is
         let cur_question_main_btn = document.querySelector(".btn_main");
         cur_question_main_btn.textContent = "Завершить тест";
     }
-
     let cur_question_topic = document.querySelector("#topic");
     let cur_question_content = document.querySelector("#question");
     if (cur_question_topic) {
         cur_question_topic.textContent = cur_question.topic;
     }
     cur_question_content.textContent = cur_question.content;
-
     if (cur_type === "variants") {
         let cur_variants_list = Array();
         for (let j = 0; j < variants.length; j++) {
@@ -91,7 +86,6 @@ document.body.addEventListener("click", function(event) {
         write("end");
         return;
     }
-
     let link_test = event.target.closest("#test");
     if (link_test) {
         event.preventDefault();
@@ -101,7 +95,6 @@ document.body.addEventListener("click", function(event) {
             void return_to_current_page();
         }
     }
-
     let link_free = event.target.closest("#free_answer");
     if (link_free) {
         event.preventDefault();
@@ -111,7 +104,6 @@ document.body.addEventListener("click", function(event) {
             void return_to_current_page();
         }
     }
-
     let link_practis = event.target.closest("#practis");
     if (link_practis) {
         event.preventDefault();

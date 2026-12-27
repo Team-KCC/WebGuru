@@ -1,7 +1,7 @@
-let questions = Array();
-let free_response = Array();
-let practice = Array();
-let variants = Array();
+let questions = [];
+let free_response = [];
+let practice = [];
+let variants = [];
 
 let num_questions = 0;
 let num_practice = 0;
@@ -35,13 +35,11 @@ async function start_quiz() {
         active_type = saved_start_type;
         localStorage.removeItem("start_type");
     }
-
     num_questions = localStorage.getItem("num_questions");
     num_practice = localStorage.getItem("num_practice");
     let raw_variants = localStorage.getItem("variants");
     let raw_questions = localStorage.getItem("questions");
     let raw_practice = localStorage.getItem("practice");
-
     let solved_questions = localStorage.getItem("solved_questions_" + course);
     let solved_practice = localStorage.getItem("solved_practice_" + course);
 
@@ -50,17 +48,15 @@ async function start_quiz() {
     variants = JSON.parse(raw_variants);
     raw_questions = JSON.parse(raw_questions);
     let parsed_practice = JSON.parse(raw_practice);
-
     if (solved_questions) {
         solved_questions = JSON.parse(solved_questions);
     } else {
-        solved_questions = Array();
+        solved_questions = [];
     }
-
     if (solved_practice) {
         solved_practice = JSON.parse(solved_practice);
     } else {
-        solved_practice = Array();
+        solved_practice = [];
     }
 
     function is_solved(arr, id) {
@@ -87,9 +83,8 @@ async function start_quiz() {
         }
     }
 
-    let pool_variants = Array();
-    let pool_input = Array();
-
+    let pool_variants = [];
+    let pool_input = [];
     for (let i = 0; i < raw_questions.length; i++) {
         if (is_solved(solved_questions, raw_questions[i].id)) {
             let new_weight = Math.floor(raw_questions[i].weight / 3);
@@ -110,7 +105,6 @@ async function start_quiz() {
     for (let i = 0; i < pool_variants.length; i++) {
         sum_variants += pool_variants[i].weight;
     }
-
     let sum_input = 0;
     for (let i = 0; i < pool_input.length; i++) {
         sum_input += pool_input[i].weight;
@@ -131,7 +125,6 @@ async function start_quiz() {
             pool_input[idx].weight = 0;
         }
     }
-
     if (num_practice && parsed_practice) {
         let sum_practice = 0;
         for (let i = 0; i < parsed_practice.length; i++) {
@@ -147,7 +140,6 @@ async function start_quiz() {
             }
             sum_practice += parsed_practice[i].weight;
         }
-
         for (let k = 0; k < num_practice; k++) {
             if (sum_practice > 0) {
                 let idx = get_weighted_id(parsed_practice, sum_practice);
@@ -157,20 +149,17 @@ async function start_quiz() {
             }
         }
     }
-
     async function can_next() {
         return new Promise(function(resolve) {
             next_step_resolve = resolve;
         });
     }
-
     i_q = 0;
     do {
         i_q++;
         let cur_question;
         let cur_id;
         let cur_type;
-
         if (active_type === "variants" && ptr_questions < questions.length) {
             cur_type = "variants";
             cur_id = ptr_questions;
@@ -196,13 +185,10 @@ async function start_quiz() {
             cur_id = ptr_practice;
             cur_question = practice[cur_id];
         }
-
         active_type = cur_type;
         let is_last = (i_q === num_questions + num_practice);
         await render_question_page(cur_question, cur_type, cur_id, variants, is_last);
-
     } while (await can_next() && i_q < num_questions + num_practice);
-
     write("end");
     window.location.href = "../result%20page/index2.html";
 }

@@ -1,10 +1,10 @@
-let cur_ans = Array(0, 0, 0, 0);
+let cur_ans = [0, 0, 0, 0];
 function select_variant(num, mode = "base", id = -1) {
     if (mode === "write") {
         if (cur_ans !== undefined) {
             write(Array(cur_ans, id, "variants"));
         }
-        cur_ans = Array(0, 0, 0, 0);
+        cur_ans = [0, 0, 0, 0];
         return;
     }
     if (cur_ans === undefined) {

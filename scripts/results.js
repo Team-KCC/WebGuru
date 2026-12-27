@@ -3,7 +3,6 @@ async function get_results() {
     if (!course) {
         course = "web";
     }
-
     let user_answers = localStorage.getItem("received_answers");
     let correctly_questions_answers = localStorage.getItem("questions_answers");
     let correctly_practice_answers = localStorage.getItem("practice_answers");
@@ -14,31 +13,27 @@ async function get_results() {
     if (user_answers) {
         user_answers = JSON.parse(user_answers);
     } else {
-        user_answers = Array();
+        user_answers = [];
     }
-
     if (correctly_questions_answers) {
         correctly_questions_answers = JSON.parse(correctly_questions_answers);
     } else {
-        correctly_questions_answers = Array();
+        correctly_questions_answers = [];
     }
-
     if (correctly_practice_answers) {
         correctly_practice_answers = JSON.parse(correctly_practice_answers);
     } else {
-        correctly_practice_answers = Array();
+        correctly_practice_answers = [];
     }
-
     if (solved_questions) {
         solved_questions = JSON.parse(solved_questions);
     } else {
-        solved_questions = Array();
+        solved_questions = [];
     }
-
     if (solved_practice) {
         solved_practice = JSON.parse(solved_practice);
     } else {
-        solved_practice = Array();
+        solved_practice = [];
     }
 
     function normalize_code(string) {
@@ -122,24 +117,20 @@ async function get_results() {
             }
         }
     }
-
     localStorage.setItem("solved_questions_" + course, JSON.stringify(solved_questions));
     localStorage.setItem("solved_practice_" + course, JSON.stringify(solved_practice));
     localStorage.removeItem("received_answers");
 
     let total_q = parseInt(localStorage.getItem("total_q_" + course), 10);
     let total_p = parseInt(localStorage.getItem("total_p_" + course), 10);
-
     let questions_percent = 0;
     if (total_q > 0) {
         questions_percent = Math.round((solved_questions.length / total_q) * 100);
     }
-
     let practice_percent = 100;
     if (total_p > 0) {
         practice_percent = Math.round((solved_practice.length / total_p) * 100);
     }
-
     let total_solved = solved_questions.length + solved_practice.length;
     let total_all = total_q + total_p;
     let total_percent = 0;
@@ -166,7 +157,6 @@ document.body.addEventListener("click", function(event) {
         window.location.href = "../trainer/index6.html";
         return;
     }
-
     let link_free = event.target.closest("#free_answer");
     if (link_free) {
         event.preventDefault();
@@ -174,7 +164,6 @@ document.body.addEventListener("click", function(event) {
         window.location.href = "../trainer/index6.html";
         return;
     }
-
     let link_practis = event.target.closest("#practis");
     if (link_practis) {
         event.preventDefault();
