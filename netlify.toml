@@ -1,0 +1,4 @@
+[[redirects]]
+  from = "/"
+  to = "/frontend/main page/index.html"
+  status = 301
